@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NuviaLab Keto Review: Get Into Ketosis Faster & Lose More Weight</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for Inter font and general aesthetics */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+        }
+        .cta-button {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 165, 0, 0.4);
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 165, 0, 0.6);
+        }
+        /* Style for the review/trust elements */
+        .trust-card {
+            background-color: white;
+            border: 1px solid #e0e7ff;
+        }
+        /* Lazy loading effect */
+        .lazy {
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+        }
+        .lazy.loaded {
+            opacity: 1;
+        }
+    </style>
+    <!-- SEO Optimization -->
+    <meta name="description" content="NuviaLab Keto speeds up ketosis, burns fat faster, and eliminates the 'keto flu' side effects. Read our full review and claim a limited-time discount now!">
+    <meta name="keywords" content="NuviaLab Keto, Keto supplement, weight loss, ketosis, ForsLean, Citrin, keto flu">
+</head>
+
+<body class="text-gray-800 antialiased">
+
+    <!-- Header & Sticky CTA -->
+    <header class="sticky top-0 z-50 bg-white border-b border-orange-100 shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <h1 class="text-xl font-extrabold text-[#f97316] tracking-tight">Keto Accelerated</h1>
+            <a href="https://nplink.net/8sksidjs" target="_blank" rel="noopener noreferrer"
+               class="cta-button px-4 py-2 bg-[#f97316] text-white font-bold rounded-full text-sm hover:bg-orange-600 focus:outline-none focus:ring-4 focus:ring-orange-300">
+                Claim Discount »
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section (Value Proposition & Primary CTA) -->
+        <section class="py-12 md:py-20 bg-white border-b-8 border-orange-100">
+            <div class="container mx-auto px-4 max-w-6xl flex flex-col lg:flex-row items-center gap-8">
+                <!-- Text Content -->
+                <div class="lg:w-1/2 text-center lg:text-left">
+                    <span class="text-sm font-semibold uppercase tracking-widest text-indigo-600 bg-indigo-100 py-1 px-3 rounded-full mb-3 inline-block">Reviewer's Choice 2024</span>
+                    <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-gray-900 mb-4">
+                        Tired of the 'Keto Flu'? <span class="text-[#f97316]">Accelerate Ketosis</span> and Burn Fat Effortlessly.
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-6">
+                        NuviaLab Keto is the nutritionist-backed formula designed to eliminate keto side effects, crush cravings, and maximize fat burning results—without the struggle.
+                    </p>
+
+                    <!-- Urgency Element -->
+                    <div class="bg-red-50 border-l-4 border-red-500 text-red-700 p-4 mb-6 rounded-lg font-medium text-lg">
+                        <p class="flex items-center justify-center lg:justify-start">
+                            <svg class="w-6 h-6 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <span class="font-bold">LIMITED TIME OFFER:</span> Special 40% Discount Ends Soon!
+                        </p>
+                    </div>
+
+                    <a href="https://nplink.net/8sksidjs" target="_blank" rel="noopener noreferrer"
+                       class="cta-button w-full lg:w-auto inline-block px-10 py-4 text-xl font-extrabold text-white bg-[#f97316] rounded-xl hover:bg-orange-600 focus:outline-none focus:ring-4 focus:ring-orange-300 uppercase shadow-xl transition duration-300">
+                        Order Now & Start Losing Weight Today »
+                    </a>
+                </div>
+
+                <!-- Image 1: Hero Banner -->
+                <div class="lg:w-1/2 mt-8 lg:mt-0 flex justify-center">
+                    <img data-src="https://i.ibb.co/Rp2Lv3jb/NAV-1.webp" alt="NuviaLab Keto Supplement Bottle" class="lazy w-full max-w-sm rounded-2xl shadow-2xl transition duration-500 ease-in-out" loading="lazy" onerror="this.onerror=null; this.src='https://placehold.co/400x500/f59e0b/ffffff?text=NuviaLab+Keto+Product';" />
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Problem/Solution Framework (The Keto Struggle) -->
+        <section class="py-12 bg-white">
+            <div class="container mx-auto px-4 max-w-6xl">
+                <h3 class="text-3xl font-bold text-center mb-10 text-gray-900">The Problem: Why Most People Fail on Keto</h3>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <!-- Pain Point 1 -->
+                    <div class="p-6 bg-red-50 rounded-xl shadow-lg">
+                        <svg class="w-10 h-10 mx-auto mb-4 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        <h4 class="font-semibold text-xl mb-2">The 'Keto Flu'</h4>
+                        <p class="text-gray-600">Weakness, lethargy, headaches, and general misery during the transition into ketosis.</p>
+                    </div>
+                    <!-- Pain Point 2 -->
+                    <div class="p-6 bg-red-50 rounded-xl shadow-lg">
+                        <svg class="w-10 h-10 mx-auto mb-4 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3 .895 3 2s-1.343 2-3 2-3-.895-3-2 1.343-2 3-2zM9 14h6m-6 4h6"></path></svg>
+                        <h4 class="font-semibold text-xl mb-2">Uncontrollable Cravings</h4>
+                        <p class="text-gray-600">Ravenous hunger and sweet cravings that make sticking to the strict diet almost impossible.</p>
+                    </div>
+                    <!-- Pain Point 3 -->
+                    <div class="p-6 bg-red-50 rounded-xl shadow-lg">
+                        <svg class="w-10 h-10 mx-auto mb-4 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v14H9z"></path></svg>
+                        <h4 class="font-semibold text-xl mb-2">Slow Fat Adaptation</h4>
+                        <p class="text-gray-600">Waiting weeks for your body to fully shift from burning carbs to efficiently burning fat for energy.</p>
+                    </div>
+                </div>
+
+                <div class="text-center mt-12">
+                    <h4 class="text-3xl font-bold text-gray-900 mb-4">The Solution: <span class="text-indigo-600">NuviaLab Keto</span></h4>
+                    <p class="text-xl text-gray-700">A powerful, natural formula developed by nutritionists to smooth the transition, crush hunger, and turbocharge your fat metabolism.</p>
+                    <a href="https://nplink.net/8sksidjs" target="_blank" rel="noopener noreferrer"
+                       class="cta-button inline-block mt-6 px-8 py-3 text-lg font-bold text-white bg-indigo-600 rounded-lg hover:bg-indigo-700 focus:outline-none focus:ring-4 focus:ring-indigo-300">
+                        Learn More & See Options »
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Detailed Product Benefits (Ingredients Breakdown) -->
+        <section class="py-16 bg-gray-50">
+            <div class="container mx-auto px-4 max-w-6xl">
+                <h3 class="text-4xl font-extrabold text-center text-gray-900 mb-12">How NuviaLab Keto Delivers Max Results</h3>
+
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <!-- Features List -->
+                    <div class="space-y-6">
+                        <!-- Benefit 1: Ketosis Accelerator -->
+                        <div class="flex items-start bg-white p-6 rounded-xl shadow-lg trust-card">
+                            <div class="flex-shrink-0 w-10 h-10 text-2xl font-bold text-center pt-1 rounded-full bg-orange-100 text-[#f97316]">1</div>
+                            <div class="ml-4">
+                                <h4 class="text-xl font-bold text-gray-900 mb-1">Activates Ketosis Faster with ForsLean®</h4>
+                                <p class="text-gray-600">This clinically-tested Indian Nettle extract increases cAMP levels, forcing your body to prioritize fat for fuel, drastically accelerating fat metabolism.</p>
+                            </div>
+                        </div>
+                        <!-- Benefit 2: Appetite Suppression -->
+                        <div class="flex items-start bg-white p-6 rounded-xl shadow-lg trust-card">
+                            <div class="flex-shrink-0 w-10 h-10 text-2xl font-bold text-center pt-1 rounded-full bg-orange-100 text-[#f97316]">2</div>
+                            <div class="ml-4">
+                                <h4 class="text-xl font-bold text-gray-900 mb-1">Crushes Cravings Using Citrin®</h4>
+                                <p class="text-gray-600">The high-quality Malabar Tamarind (Garcinia Cambogia) extract acts as a natural appetite suppressant, reducing hunger and the need for snacking, making your diet sustainable.</p>
+                            </div>
+                        </div>
+                        <!-- Benefit 3: Energy & Mood Support -->
+                        <div class="flex items-start bg-white p-6 rounded-xl shadow-lg trust-card">
+                            <div class="flex-shrink-0 w-10 h-10 text-2xl font-bold text-center pt-1 rounded-full bg-orange-100 text-[#f97316]">3</div>
+                            <div class="ml-4">
+                                <h4 class="text-xl font-bold text-gray-900 mb-1">Boosts Energy & Focus (Goodbye Keto Fog)</h4>
+                                <p class="text-gray-600">With Guarana and Vitamin B6, the formula supports metabolism and provides sustained energy, helping you power through workouts and stay focused.</p>
+                            </div>
+                        </div>
+                        <!-- Benefit 4: Max Absorption -->
+                        <div class="flex items-start bg-white p-6 rounded-xl shadow-lg trust-card">
+                            <div class="flex-shrink-0 w-10 h-10 text-2xl font-bold text-center pt-1 rounded-full bg-orange-100 text-[#f97316]">4</div>
+                            <div class="ml-4">
+                                <h4 class="text-xl font-bold text-gray-900 mb-1">100% Bioavailable with BioPerine®</h4>
+                                <p class="text-gray-600">Black Pepper extract ensures all these powerful natural ingredients are absorbed by your body, maximizing effectiveness and minimizing waste.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Image 2: Comparison/Features -->
+                    <div class="mt-8 lg:mt-0 flex justify-center">
+                        <img data-src="https://i.ibb.co/LXbqhrDR/Screenshot-2025-12-01-151735.png" alt="Comparison chart showing better results with NuviaLab Keto" class="lazy w-full max-w-lg rounded-2xl shadow-2xl transition duration-500 ease-in-out" loading="lazy" onerror="this.onerror=null; this.src='https://placehold.co/500x350/f59e0b/ffffff?text=Results+Comparison+Chart';" />
+                    </div>
+                </div>
+
+                <div class="mt-12 text-center">
+                    <a href="https://nplink.net/8sksidjs" target="_blank" rel="noopener noreferrer"
+                       class="cta-button inline-block px-8 py-3 text-xl font-extrabold text-white bg-[#f97316] rounded-xl hover:bg-orange-600 focus:outline-none focus:ring-4 focus:ring-orange-300 uppercase shadow-lg">
+                        See Ingredient Details & Pricing »
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Social Proof & Trust Elements -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4 max-w-6xl">
+                <h3 class="text-4xl font-extrabold text-center text-gray-900 mb-4">Real People. Real Results.</h3>
+                <p class="text-xl text-center text-gray-600 mb-12">They found out how easy it is to achieve ketosis with NuviaLab Keto.</p>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Testimonial 1: Kate, 32 -->
+                    <div class="p-6 rounded-xl shadow-xl trust-card border-t-4 border-indigo-500">
+                        <p class="text-gray-700 italic mb-4">"The keto diet turned out to be the most effective, but NuviaLab Keto made it perfect. I went from 69kg to 63kg! I have the best weight loss results ever."</p>
+                        <div class="flex items-center">
+                            <img data-src="https://placehold.co/60x60/f97316/ffffff?text=K" alt="Kate, 32" class="lazy w-12 h-12 rounded-full object-cover mr-4" loading="lazy" onerror="this.onerror=null; this.src='https://placehold.co/60x60/f97316/ffffff?text=K';" />
+                            <div>
+                                <p class="font-bold text-gray-900">Kate, 32 years old</p>
+                                <p class="text-sm text-gray-500">6kg Lost & Feeling Great</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2: Evelyn, 24 -->
+                    <div class="p-6 rounded-xl shadow-xl trust-card border-t-4 border-indigo-500">
+                        <p class="text-gray-700 italic mb-4">"I dreamed about losing weight for years. An effective ketogenic diet combined with NuviaLab Keto allowed me to lose 6kg and feel better than ever! I highly recommend it!"</p>
+                        <div class="flex items-center">
+                            <img data-src="https://placehold.co/60x60/f97316/ffffff?text=E" alt="Evelyn, 24" class="lazy w-12 h-12 rounded-full object-cover mr-4" loading="lazy" onerror="this.onerror=null; this.src='https://placehold.co/60x60/f97316/ffffff?text=E';" />
+                            <div>
+                                <p class="font-bold text-gray-900">Evelyn, 24 years old</p>
+                                <p class="text-sm text-gray-500">Achieved Dream Weight of 61kg</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3: Ann, 27 -->
+                    <div class="p-6 rounded-xl shadow-xl trust-card border-t-4 border-indigo-500">
+                        <p class="text-gray-700 italic mb-4">"If you follow the keto diet, then this supplement is a must—I went through the keto flu stage much more smoothly! I feel very well and the kilograms are coming off!"</p>
+                        <div class="flex items-center">
+                            <img data-src="https://placehold.co/60x60/f97316/ffffff?text=A" alt="Ann, 27" class="lazy w-12 h-12 rounded-full object-cover mr-4" loading="lazy" onerror="this.onerror=null; this.src='https://placehold.co/60x60/f97316/ffffff?text=A';" />
+                            <div>
+                                <p class="font-bold text-gray-900">Ann, 27 years old</p>
+                                <p class="text-sm text-gray-500">Smooth Keto Transition</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trust Badges & Guarantee (Risk Reversal) -->
+                <div class="mt-12 text-center pt-8 border-t border-gray-200">
+                    <h4 class="text-2xl font-semibold mb-6 text-gray-800">Safety, Comfort, & Quality Guaranteed</h4>
+                    <div class="flex flex-wrap justify-center gap-6">
+                        <div class="flex flex-col items-center p-4 bg-green-50 rounded-lg shadow-md">
+                            <svg class="w-8 h-8 text-green-600 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2l4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <span class="text-sm font-medium">Created by Nutritionists</span>
+                        </div>
+                        <div class="flex flex-col items-center p-4 bg-green-50 rounded-lg shadow-md">
+                            <svg class="w-8 h-8 text-green-600 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <span class="text-sm font-medium">Manufactured in the EU</span>
+                        </div>
+                        <div class="flex flex-col items-center p-4 bg-green-50 rounded-lg shadow-md">
+                            <svg class="w-8 h-8 text-green-600 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3 .895 3 2s-1.343 2-3 2-3-.895-3-2 1.343-2 3-2z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14c-1.657 0-3-.895-3-2s1.343-2 3-2 3 .895 3 2-1.343 2-3 2z"></path></svg>
+                            <span class="text-sm font-medium">Vegan Friendly Formula</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. FAQ Section (Objection Handling) -->
+        <section class="py-16 bg-gray-50 border-t border-gray-200">
+            <div class="container mx-auto px-4 max-w-4xl">
+                <h3 class="text-4xl font-extrabold text-center text-gray-900 mb-12">Frequently Asked Questions</h3>
+
+                <div class="space-y-4">
+                    <!-- FAQ 1 -->
+                    <details class="bg-white p-5 rounded-lg shadow-md border border-gray-200">
+                        <summary class="font-semibold text-lg cursor-pointer flex justify-between items-center">
+                            How does NuviaLab Keto work?
+                            <svg class="w-5 h-5 ml-2 transform details-svg" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </summary>
+                        <p class="mt-3 text-gray-600">The supplement works by combining patented ingredients like ForsLean® and Citrin®. ForsLean® increases fat metabolism and Citrin® suppresses appetite and thermogenesis. This dual-action approach accelerates the transition into ketosis and helps maintain it comfortably while reducing hunger pangs.</p>
+                    </details>
+
+                    <!-- FAQ 2 -->
+                    <details class="bg-white p-5 rounded-lg shadow-md border border-gray-200">
+                        <summary class="font-semibold text-lg cursor-pointer flex justify-between items-center">
+                            When will I see results?
+                            <svg class="w-5 h-5 ml-2 transform details-svg" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </summary>
+                        <p class="mt-3 text-gray-600">Many users report feeling less lethargic and experiencing fewer cravings within the first few weeks. Visible weight loss changes often begin to appear within the first month (as seen by our customers reporting 5kg lost in 1 month), accelerating significantly with continued use.</p>
+                    </details>
+
+                    <!-- FAQ 3 -->
+                    <details class="bg-white p-5 rounded-lg shadow-md border border-gray-200">
+                        <summary class="font-semibold text-lg cursor-pointer flex justify-between items-center">
+                            Are there any side effects?
+                            <svg class="w-5 h-5 ml-2 transform details-svg" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </summary>
+                        <p class="mt-3 text-gray-600">NuviaLab Keto is made with 100% natural, high-quality ingredients and is vegan-friendly. Its formula is designed to *eliminate* the negative side effects (like the 'keto flu') often associated with starting a ketogenic diet. We recommend consulting your doctor if you have any pre-existing medical conditions.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Final CTA Section (Urgency & Next Step) -->
+        <section class="py-16 bg-[#f97316] text-white">
+            <div class="container mx-auto px-4 max-w-4xl text-center">
+                <h3 class="text-4xl font-extrabold mb-4">Stop Struggling. Start Succeeding.</h3>
+                <p class="text-2xl font-medium mb-8">Trust the specialists and natural ingredients to achieve the best weight loss results.</p>
+
+                <!-- Final Urgency Callout -->
+                <div class="bg-yellow-100 text-yellow-800 p-4 mb-8 rounded-xl font-bold text-xl shadow-inner">
+                    <p>Last Chance: Special discount ends soon. Don't miss out!</p>
+                </div>
+
+                <a href="https://nplink.net/8sksidjs" target="_blank" rel="noopener noreferrer"
+                   class="cta-button w-full sm:w-auto inline-block px-12 py-5 text-2xl font-extrabold text-black bg-yellow-400 rounded-2xl hover:bg-yellow-500 focus:outline-none focus:ring-4 focus:ring-yellow-300 uppercase shadow-2xl transition duration-300">
+                    Order NuviaLab Keto Now & Save »
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer & Compliance -->
+    <footer class="bg-gray-900 text-gray-400 py-8">
+        <div class="container mx-auto px-4 max-w-6xl text-center text-sm">
+            <p class="mb-4">NuviaLab® Keto © 2025 | All rights reserved.</p>
+            <p class="mb-4 text-xs italic bg-gray-800 p-2 rounded">
+                <span class="font-bold text-yellow-400">Affiliate Disclosure:</span> As an affiliate, I earn from qualifying purchases made through the links on this page, which helps support this content.
+            </p>
+            <p class="mb-4 text-xs">
+                Disclaimer: These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. Results may vary.
+            </p>
+            <div class="space-x-4">
+                <a href="#" class="hover:text-white">Privacy Policy</a>
+                <span class="text-gray-600">|</span>
+                <a href="#" class="hover:text-white">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Lazy Loading and Accessibility -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Lazy Loading Images
+            const lazyImages = document.querySelectorAll('img.lazy');
+            const observer = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.src = img.dataset.src;
+                        img.classList.remove('lazy');
+                        img.classList.add('loaded');
+                        obs.unobserve(img);
+                    }
+                });
+            }, {
+                rootMargin: '0px 0px 200px 0px',
+                threshold: 0.01
+            });
+
+            lazyImages.forEach(img => {
+                observer.observe(img);
+            });
+
+            // Accessibility: Toggle SVG for FAQ
+            document.querySelectorAll('details').forEach(detail => {
+                detail.addEventListener('toggle', () => {
+                    const svg = detail.querySelector('.details-svg');
+                    if (detail.open) {
+                        svg.classList.add('rotate-180');
+                    } else {
+                        svg.classList.remove('rotate-180');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
